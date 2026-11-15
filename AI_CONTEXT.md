@@ -2,7 +2,7 @@
 
 > Purpose: give any AI assistant (or person) what's needed to continue or recreate this project. Read fully before doing any work; keep it updated. The portfolio-wide rules began in Project 1 (repo `olist_marketing_and_sales_dashboard`, `AI_CONTEXT.md`); the ones that apply here are restated below.
 
-Last updated: 2026-11-10
+Last updated: 2026-11-15 (question as the §1 header, R30)
 
 ## 1. The portfolio
 AI-assisted analyses of public datasets by Sanjay Koduvalli (marketing analytics, IBM; previously Macy's), each a case study with reproducible code, validation at every layer, and a dashboard or code output. Home page: https://sanjaykoduvalli.github.io/ (repo `sanjaykoduvalli.github.io`). One repo per project, served at `https://sanjaykoduvalli.github.io/<repo>/`. This project: https://github.com/SanjayKoduvalli/upworthy_headlines
